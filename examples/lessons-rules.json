@@ -1,0 +1,20 @@
+{
+  "rules": [
+    {
+      "id": "pnpm-only",
+      "pattern": "^\\s*(npm\\s+(i|install|ci|add)\\b|yarn(\\s|$))",
+      "reason": "This project uses pnpm. Use pnpm install / pnpm add instead."
+    },
+    {
+      "id": "no-migrate-staging",
+      "pattern": "\\bmigrate\\b.*(staging|prod)",
+      "reason": "Migrations only run against localhost. Check DATABASE_URL first."
+    },
+    {
+      "id": "no-force-push",
+      "pattern": "\\bgit\\s+push\\b.*(--force\\b|--force-with-lease\\b|\\s-f\\b)",
+      "reason": "Never force-push. Push a new commit, or ask the user.",
+      "enabled": false
+    }
+  ]
+}

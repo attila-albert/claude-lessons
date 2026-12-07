@@ -1,0 +1,14 @@
+{
+  "name": "lessons",
+  "displayName": "Lessons",
+  "version": "1.0.0",
+  "description": "Stops Claude Code from repeating the same mistakes: saves a short lesson after each mistake, loads the project's lessons at every session start, and turns the rules you mark as hard into hook checks that block the command.",
+  "author": {
+    "name": "Ninja Builder",
+    "url": "https://www.ninjabuilder.app"
+  },
+  "homepage": "https://github.com/attila-albert/claude-lessons",
+  "repository": "https://github.com/attila-albert/claude-lessons",
+  "license": "MIT",
+  "keywords": ["lessons", "memory", "mistakes", "rules", "hooks", "guardrails", "claude-md"]
+}

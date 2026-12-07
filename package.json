@@ -1,0 +1,12 @@
+{
+  "name": "claude-lessons",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Claude Code plugin: project lessons loaded every session, hard rules enforced by hooks.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test"
+  }
+}

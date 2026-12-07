@@ -1,0 +1,17 @@
+{
+  "name": "ninja-builder",
+  "description": "Free Claude Code plugins from Ninja Builder.",
+  "owner": {
+    "name": "Ninja Builder",
+    "url": "https://www.ninjabuilder.app"
+  },
+  "plugins": [
+    {
+      "name": "lessons",
+      "source": "./",
+      "description": "Stops Claude Code from repeating the same mistakes: project lessons loaded at every session start, plus optional hard rules that block commands.",
+      "category": "productivity",
+      "tags": ["lessons", "memory", "guardrails", "hooks"]
+    }
+  ]
+}
